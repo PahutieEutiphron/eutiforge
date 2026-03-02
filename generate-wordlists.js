@@ -1,5 +1,5 @@
 /**
- * Generates username and password wordlists for the SkillForge challenge.
+ * Generates username and password wordlists for the EutiForge challenge.
  * Run: node generate-wordlists.js
  *
  * Valid credentials hidden in the lists:

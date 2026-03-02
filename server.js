@@ -19,7 +19,7 @@ app.use(express.json());
 // Realistic response headers
 app.use((req, res, next) => {
   res.set({
-    'X-Powered-By': 'SkillForge/2.1.3',
+    'X-Powered-By': 'EutiForge/2.1.3',
     'X-Request-Id': crypto.randomUUID(),
     'X-Frame-Options': 'DENY',
     'X-Content-Type-Options': 'nosniff',
@@ -45,6 +45,6 @@ app.get('/:page.html', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`\n  SkillForge v2.1.3`);
+  console.log(`\n  EutiForge v2.1.3`);
   console.log(`  Running on http://localhost:${PORT}\n`);
 });

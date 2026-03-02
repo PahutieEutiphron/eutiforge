@@ -1,6 +1,6 @@
-# SkillForge - Web Security Assessment Challenge
+# EutiForge - Web Security Assessment Challenge
 
-SkillForge is a deliberately vulnerable web application built to practice real-world web penetration testing. It's a creative services marketplace where users can request custom work from creators — and it has security flaws hidden throughout.
+EutiForge is a deliberately vulnerable web application built to practice real-world web penetration testing. It's a creative services marketplace where users can request custom work from creators — and it has security flaws hidden throughout.
 
 This is **not** a CTF. There are no flags. The vulnerabilities are designed to mirror what you'd actually find during a web application pentest.
 
@@ -12,7 +12,7 @@ Requires [Node.js](https://nodejs.org/) v18+.
 
 ```bash
 git clone <repo-url>
-cd skillforge
+cd eutiforge
 npm install
 node generate-wordlists.js
 node server.js
@@ -22,7 +22,7 @@ node server.js
 
 ```bash
 git clone <repo-url>
-cd skillforge
+cd eutiforge
 docker-compose up --build
 ```
 

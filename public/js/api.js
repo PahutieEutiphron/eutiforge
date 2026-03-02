@@ -1,7 +1,7 @@
 const API_BASE = '/api/v1';
 
 async function apiCall(endpoint, options = {}) {
-  const token = localStorage.getItem('sf_token');
+  const token = localStorage.getItem('ef_token');
 
   const headers = {
     'Content-Type': 'application/json',
@@ -24,22 +24,22 @@ async function apiCall(endpoint, options = {}) {
 }
 
 function getUser() {
-  const raw = localStorage.getItem('sf_user');
+  const raw = localStorage.getItem('ef_user');
   return raw ? JSON.parse(raw) : null;
 }
 
 function getToken() {
-  return localStorage.getItem('sf_token');
+  return localStorage.getItem('ef_token');
 }
 
 function saveSession(token, user) {
-  localStorage.setItem('sf_token', token);
-  localStorage.setItem('sf_user', JSON.stringify(user));
+  localStorage.setItem('ef_token', token);
+  localStorage.setItem('ef_user', JSON.stringify(user));
 }
 
 function clearSession() {
-  localStorage.removeItem('sf_token');
-  localStorage.removeItem('sf_user');
+  localStorage.removeItem('ef_token');
+  localStorage.removeItem('ef_user');
 }
 
 function requireAuth() {

@@ -76,6 +76,15 @@ router.post('/invite', authenticate, requireRole('creator', 'admin'), (req, res)
 
   const role = req.body.role || 'creator';
 
+  // Check if already invited
+  const existingInvite = db.invites.findByEmail(email);
+  if (existingInvite) {
+    return res.status(409).json({
+      error: 'Already invited',
+      message: `You've already invited ${email} to join your team.`
+    });
+  }
+
   const existingUser = db.users.findByEmail(email);
 
   if (existingUser) {
