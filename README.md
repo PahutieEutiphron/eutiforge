@@ -50,7 +50,7 @@ Use **Burp Suite** as your proxy. Inspect every request and response carefully.
 
 ## Vulnerability Checklist
 
-Here's a list of common web vulnerabilities to look for during your assessment. Not all of these are present in the application — part of the challenge is figuring out which ones are.
+Here's a list of common web vulnerabilities to look for during your assessment. Not all of these are present in the application. Part of the challenge is figuring out which ones are.
 
 - [ ] SQL Injection (SQLi)
 - [ ] Cross-Site Scripting (XSS) — Reflected, Stored, or DOM-based
