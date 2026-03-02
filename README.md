@@ -48,6 +48,32 @@ Use **Burp Suite** as your proxy. Inspect every request and response carefully.
 - Look at what the server sends back, not just what the page shows you.
 - If something blocks you, think about whether the block is enforced where it should be.
 
+## Vulnerability Checklist
+
+Here's a list of common web vulnerabilities to look for during your assessment. Not all of these are present in the application — part of the challenge is figuring out which ones are.
+
+- [ ] SQL Injection (SQLi)
+- [ ] Cross-Site Scripting (XSS) — Reflected, Stored, or DOM-based
+- [ ] Cross-Site Request Forgery (CSRF)
+- [ ] Broken Authentication / Brute Force
+- [ ] Rate Limiting Bypass
+- [ ] Username Enumeration
+- [ ] Insecure Direct Object Reference (IDOR)
+- [ ] Broken Object Level Authorization (BOLA)
+- [ ] Broken Function Level Authorization (BFLA)
+- [ ] Mass Assignment
+- [ ] Privilege Escalation (Horizontal / Vertical)
+- [ ] Insecure Password Reset Flow
+- [ ] Insecure Password Change (missing old password verification)
+- [ ] JWT Token Manipulation / Signature Bypass
+- [ ] Server-Side Request Forgery (SSRF)
+- [ ] Information Disclosure (verbose errors, headers, stack traces)
+- [ ] Directory Traversal / Path Traversal
+- [ ] Security Misconfiguration
+- [ ] Missing Access Controls on API Endpoints
+- [ ] Client-Side Validation Bypass
+- [ ] Parameter Tampering
+
 ## Reporting
 
 If you're using this as a training exercise, document your findings like a real pentest report:
